@@ -1,0 +1,69 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg-info/
+.eggs/
+.env
+.venv
+venv/
+env/
+*.sqlite3
+
+# Logs
+*.log
+logs/
+debug.log
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.iml
+
+# Build / Dist
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+*.jar
+
+# Coverage / Reports
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+*.gcda
+*.gcno
+*.gcov
+
+# Misc
+*.tmp
+*.bak
+*.old
+
+
+# Data
+*.pdf
+*media/documents/data/*
+*media/documents/dev/*
+*media/documents/hr/*
